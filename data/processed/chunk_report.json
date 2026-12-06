@@ -1,0 +1,44 @@
+{
+  "total_chunks": 160,
+  "by_doc_type": {
+    "scheme_fact": 140,
+    "scheme_profile": 10,
+    "procedural": 6,
+    "regulatory": 4
+  },
+  "by_fact_category": {
+    "expense_ratio": 11,
+    "exit_load": 11,
+    "min_sip": 10,
+    "min_lumpsum": 10,
+    "lock_in_period": 10,
+    "riskometer": 11,
+    "benchmark_index": 10,
+    "investment_objective": 10,
+    "fund_manager": 10,
+    "launch_date": 10,
+    "stamp_duty": 10,
+    "min_additional_investment": 10,
+    "nav": 10,
+    "aum": 10,
+    "scheme_profile": 10,
+    "how_to_invest": 1,
+    "how_to_redeem": 1,
+    "sip_vs_lumpsum": 1,
+    "elss_lock_in": 1,
+    "cas_statement": 1,
+    "capital_gains_report": 1,
+    "account_statement": 1
+  },
+  "token_proxy_words": {
+    "min": 37,
+    "avg": 55.95,
+    "max": 129
+  },
+  "needs_review_chunk_ids": [
+    "quantum-flexi-cap-fund-direct-growth:expense_ratio:fc6d7833",
+    "quantum-multi-asset-allocation-fund-direct-growth:benchmark_index:d42341c2"
+  ],
+  "verify_errors": [],
+  "ok": true
+}

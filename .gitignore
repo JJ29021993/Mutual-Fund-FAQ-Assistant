@@ -1,0 +1,51 @@
+# Environment variables (any directory)
+.env
+**/.env
+.env.local
+.env.*.local
+docs/.env
+
+# Local smoke / scratch indexes
+data/_chroma_smoke/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Local Data & Indexes
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# Phase 7 Policy A: ship verified processed JSON corpus; rebuild chroma locally/CI.
+!data/processed/normalized_schemes.json
+!data/processed/chunks.jsonl
+!data/processed/bm25_corpus.json
+!data/processed/chunk_report.json
+data/chroma_db/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+.hf_cache/
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* Stitch design system: MF FAQ Facts-Only (assets/11083139622689440095) */
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Newsreader", ui-serif, Georgia, serif;
+
+  --color-on-surface: #171d1b;
+  --color-on-surface-variant: #3f4945;
+  --color-outline: #6f7975;
+  --color-outline-variant: #bec9c4;
+  --color-surface: #f6faf7;
+  --color-surface-low: #f0f5f2;
+  --color-surface-container: #eaefec;
+  --color-surface-high: #e4e9e6;
+  --color-panel: #ffffff;
+  --color-primary: #005243;
+  --color-primary-container: #1a6b5a;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #9de9d3;
+  --color-secondary-container: #beecdf;
+  --color-banner: #0d3b32;
+  --color-banner-text: #e8f5f0;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-refusal: #8a5a12;
+  --color-refusal-bg: #f8efd9;
+  --color-factsheet: #194c6a;
+  --color-factsheet-bg: #e4eef7;
+  --color-privacy: #93000a;
+  --color-privacy-bg: #ffdad6;
+  --color-clarify: #3f4945;
+  --color-clarify-bg: #e4e9e6;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+    background: var(--color-surface-low);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+}

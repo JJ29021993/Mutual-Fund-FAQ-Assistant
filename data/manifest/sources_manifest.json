@@ -1,0 +1,240 @@
+{
+  "manifest_version": "1.0.0",
+  "last_reviewed": "2026-11-29",
+  "schemes": [
+    {
+      "scheme_slug": "hdfc-mid-cap-fund-direct-growth",
+      "scheme_name": "HDFC Mid Cap Fund Direct Growth",
+      "amc": "HDFC Mutual Fund",
+      "category": "Mid Cap",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "hdfc mid cap",
+        "hdfc mid-cap",
+        "hdfc mid cap fund",
+        "hdfc mid cap opportunities",
+        "hdfc midcap direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "official_scheme_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-mid-cap-opportunities-fund/direct",
+      "sid_kim_url": "https://www.hdfcfund.com/statutory-disclosure/scheme-information-document",
+      "factsheet_url": "https://www.hdfcfund.com/investor-services/factsheets"
+    },
+    {
+      "scheme_slug": "hdfc-small-cap-fund-direct-growth",
+      "scheme_name": "HDFC Small Cap Fund Direct Growth",
+      "amc": "HDFC Mutual Fund",
+      "category": "Small Cap",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "hdfc small cap",
+        "hdfc small-cap",
+        "hdfc small cap fund",
+        "hdfc smallcap direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
+      "official_scheme_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-small-cap-fund/direct",
+      "sid_kim_url": "https://www.hdfcfund.com/statutory-disclosure/scheme-information-document",
+      "factsheet_url": "https://www.hdfcfund.com/investor-services/factsheets"
+    },
+    {
+      "scheme_slug": "hdfc-large-cap-fund-direct-growth",
+      "scheme_name": "HDFC Large Cap Fund Direct Growth",
+      "amc": "HDFC Mutual Fund",
+      "category": "Large Cap",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "hdfc large cap",
+        "hdfc large-cap",
+        "hdfc large cap fund",
+        "hdfc top 100",
+        "hdfc largecap direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "official_scheme_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-cap-fund/direct",
+      "sid_kim_url": "https://www.hdfcfund.com/statutory-disclosure/scheme-information-document",
+      "factsheet_url": "https://www.hdfcfund.com/investor-services/factsheets"
+    },
+    {
+      "scheme_slug": "hdfc-silver-etf-fof-direct-growth",
+      "scheme_name": "HDFC Silver ETF FoF Direct Growth",
+      "amc": "HDFC Mutual Fund",
+      "category": "FoF (Commodities / Silver)",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "hdfc silver etf fof",
+        "hdfc silver fof",
+        "hdfc silver etf fund of fund",
+        "hdfc silver direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
+      "official_scheme_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-silver-etf-fund-of-fund/direct",
+      "sid_kim_url": "https://www.hdfcfund.com/statutory-disclosure/scheme-information-document",
+      "factsheet_url": "https://www.hdfcfund.com/investor-services/factsheets"
+    },
+    {
+      "scheme_slug": "hdfc-multi-cap-fund-direct-growth",
+      "scheme_name": "HDFC Multi Cap Fund Direct Growth",
+      "amc": "HDFC Mutual Fund",
+      "category": "Multi Cap",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "hdfc multi cap",
+        "hdfc multi-cap",
+        "hdfc multi cap fund",
+        "hdfc multicap direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
+      "official_scheme_url": "https://www.hdfcfund.com/explore/mutual-funds/hdfc-multi-cap-fund/direct",
+      "sid_kim_url": "https://www.hdfcfund.com/statutory-disclosure/scheme-information-document",
+      "factsheet_url": "https://www.hdfcfund.com/investor-services/factsheets"
+    },
+    {
+      "scheme_slug": "quantum-ethical-fund-direct-growth",
+      "scheme_name": "Quantum Ethical Fund Direct Growth",
+      "amc": "Quantum Mutual Fund",
+      "category": "Sectoral / Thematic (Ethical)",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "quantum ethical",
+        "quantum ethical fund",
+        "quantum ethical direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/quantum-ethical-fund-direct-growth",
+      "official_scheme_url": "https://www.quantumamc.com/equity-funds/quantum-ethical-fund",
+      "sid_kim_url": "https://www.quantumamc.com/downloads/sid-kim",
+      "factsheet_url": "https://www.quantumamc.com/factsheets"
+    },
+    {
+      "scheme_slug": "quantum-small-cap-fund-direct-growth",
+      "scheme_name": "Quantum Small Cap Fund Direct Growth",
+      "amc": "Quantum Mutual Fund",
+      "category": "Small Cap",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "quantum small cap",
+        "quantum small-cap",
+        "quantum small cap fund",
+        "quantum smallcap direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/quantum-small-cap-fund-direct-growth",
+      "official_scheme_url": "https://www.quantumamc.com/equity-funds/quantum-small-cap-fund",
+      "sid_kim_url": "https://www.quantumamc.com/downloads/sid-kim",
+      "factsheet_url": "https://www.quantumamc.com/factsheets"
+    },
+    {
+      "scheme_slug": "quantum-flexi-cap-fund-direct-growth",
+      "scheme_name": "Quantum Flexi Cap Fund Direct Growth",
+      "amc": "Quantum Mutual Fund",
+      "category": "Flexi Cap",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "quantum flexi cap",
+        "quantum flexi-cap",
+        "quantum flexi cap fund",
+        "quantum flexicap direct growth"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/quantum-flexi-cap-fund-direct-growth",
+      "official_scheme_url": "https://www.quantumamc.com/equity-funds/quantum-flexi-cap-fund",
+      "sid_kim_url": "https://www.quantumamc.com/downloads/sid-kim",
+      "factsheet_url": "https://www.quantumamc.com/factsheets"
+    },
+    {
+      "scheme_slug": "quantum-elss-tax-saver-fund-direct-growth",
+      "scheme_name": "Quantum ELSS Tax Saver Fund Direct Growth",
+      "amc": "Quantum Mutual Fund",
+      "category": "ELSS (Tax Saving)",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "quantum elss",
+        "quantum tax saver",
+        "quantum elss tax saver",
+        "quantum elss tax saver fund",
+        "quantum tax saving fund"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/quantum-elss-tax-saver-fund-direct-growth",
+      "official_scheme_url": "https://www.quantumamc.com/equity-funds/quantum-elss-tax-saver-fund",
+      "sid_kim_url": "https://www.quantumamc.com/downloads/sid-kim",
+      "factsheet_url": "https://www.quantumamc.com/factsheets"
+    },
+    {
+      "scheme_slug": "quantum-multi-asset-allocation-fund-direct-growth",
+      "scheme_name": "Quantum Multi Asset Allocation Fund Direct Growth",
+      "amc": "Quantum Mutual Fund",
+      "category": "Multi Asset Allocation",
+      "plan_type": "Direct - Growth",
+      "aliases": [
+        "quantum multi asset",
+        "quantum multi asset allocation",
+        "quantum multi asset allocation fund",
+        "quantum multi-asset fund"
+      ],
+      "reference_groww_url": "https://groww.in/mutual-funds/quantum-multi-asset-allocation-fund-direct-growth",
+      "official_scheme_url": "https://www.quantumamc.com/hybrid-funds/quantum-multi-asset-allocation-fund",
+      "sid_kim_url": "https://www.quantumamc.com/downloads/sid-kim",
+      "factsheet_url": "https://www.quantumamc.com/factsheets"
+    }
+  ],
+  "procedural_and_regulatory_sources": [
+    {
+      "source_id": "groww_statements_capital_gains",
+      "title": "Groww Help: Downloading Mutual Fund Statements & Capital Gains Reports",
+      "doc_type": "procedural",
+      "authority": "Groww Help",
+      "topics": [
+        "capital_gains_report",
+        "account_statement",
+        "elss_statement",
+        "download_reports"
+      ],
+      "source_url": "https://groww.in/help/mutual-funds/mf-dashboard",
+      "description": "Official Groww reference help workflow for downloading mutual fund holding statements, ELSS statements, and capital gains reports.",
+      "use_for_refusal_education": false
+    },
+    {
+      "source_id": "mfcentral_cas_download",
+      "title": "MF Central: Consolidated Account Statement (CAS) & Capital Gains Download",
+      "doc_type": "procedural",
+      "authority": "MF Central",
+      "topics": [
+        "cas_statement",
+        "capital_gains_report",
+        "account_statement"
+      ],
+      "source_url": "https://www.mfcentral.com/",
+      "description": "Joint CAMS and KFintech investor portal for downloading Consolidated Account Statements (CAS) and capital gains statements across AMCs.",
+      "use_for_refusal_education": false
+    },
+    {
+      "source_id": "amfi_investor_corner",
+      "title": "AMFI Investor Education: Understanding Mutual Funds, ELSS & Riskometer",
+      "doc_type": "regulatory",
+      "authority": "AMFI",
+      "topics": [
+        "elss_lock_in",
+        "riskometer",
+        "expense_ratio",
+        "exit_load",
+        "investor_education"
+      ],
+      "source_url": "https://www.amfiindia.com/investor-corner/knowledge-center/what-are-mutual-funds-new.html",
+      "description": "Official AMFI investor education resource explaining mutual fund concepts, ELSS 3-year lock-in rules, TER, exit load, and riskometer categories.",
+      "use_for_refusal_education": true
+    },
+    {
+      "source_id": "sebi_investor_education",
+      "title": "SEBI Investor Education Portal: Mutual Fund Guidelines & Riskometer",
+      "doc_type": "regulatory",
+      "authority": "SEBI",
+      "topics": [
+        "riskometer",
+        "investor_education",
+        "sebi_guidelines",
+        "scheme_categorization"
+      ],
+      "source_url": "https://investor.sebi.gov.in/",
+      "description": "Official SEBI investor awareness portal providing neutral regulatory guidance on mutual fund disclosures, riskometer levels, and investor rights.",
+      "use_for_refusal_education": true
+    }
+  ]
+}

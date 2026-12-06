@@ -1,0 +1,28 @@
+# Core API & Validation
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Async Thread Persistence
+aiosqlite==0.20.0
+
+# Ingestion & Parsing
+httpx==0.28.1
+beautifulsoup4==4.12.3
+pdfplumber==0.11.4
+
+# Hybrid Retrieval & Fuzzy Scheme Resolution
+# chromadb>=1.0 ships Windows wheels (0.6.x needs MSVC to build chroma-hnswlib)
+chromadb==1.5.9
+sentence-transformers==3.3.1
+rank-bm25==0.2.2
+rapidfuzz==3.11.0
+
+# LLM Clients (Groq uses the OpenAI-compatible SDK; others optional by LLM_PROVIDER)
+openai==1.59.3
+google-genai==0.8.0
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.2
