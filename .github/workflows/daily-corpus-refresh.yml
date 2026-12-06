@@ -6,8 +6,9 @@ name: Daily volatile corpus refresh
 
 on:
   schedule:
-    # After typical AMFI/AMC NAV publish: 14:00 UTC ≈ 19:30 IST, weekdays.
-    - cron: "0 14 * * 1-5"
+    # ~10:00 PM IST daily (IST = UTC+5:30 → 16:30 UTC).
+    # GitHub cron is UTC-only and may run a few minutes late.
+    - cron: "30 16 * * *"
   workflow_dispatch:
 
 permissions:
