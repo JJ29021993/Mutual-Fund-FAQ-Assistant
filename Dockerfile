@@ -27,8 +27,9 @@ ENV EMBEDDING_DEVICE=cpu \
     PYTHONDONTWRITEBYTECODE=1
 
 # Rebuild Chroma (+ refresh BM25) from committed chunks — no data/raw needed.
-RUN python scripts/build_index.py --from-chunks \
-    && python scripts/verify_corpus.py
+# Do not run verify_corpus.py here: it requires data/raw/snapshot_metadata.json,
+# which is gitignored / dockerignored and absent at image build time.
+RUN python scripts/build_index.py --from-chunks
 
 COPY scripts/docker-entrypoint.sh /app/scripts/docker-entrypoint.sh
 RUN chmod +x /app/scripts/docker-entrypoint.sh
