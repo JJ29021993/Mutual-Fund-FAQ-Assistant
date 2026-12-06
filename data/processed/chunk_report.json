@@ -36,7 +36,7 @@
     "max": 129
   },
   "needs_review_chunk_ids": [
-    "quantum-flexi-cap-fund-direct-growth:expense_ratio:fc6d7833",
+    "quantum-flexi-cap-fund-direct-growth:expense_ratio:5645e80e",
     "quantum-multi-asset-allocation-fund-direct-growth:benchmark_index:d42341c2"
   ],
   "verify_errors": [],
