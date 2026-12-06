@@ -686,6 +686,14 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
         action="store_true",
         help="Skip extraction and reuse existing normalized_schemes.json (for re-indexing).",
     )
+    parser.add_argument(
+        "--from-chunks",
+        action="store_true",
+        help=(
+            "Build Chroma + BM25 only from an existing chunks.jsonl "
+            "(no raw snapshots required — use for Docker/Railway deploys)."
+        ),
+    )
     return parser.parse_args(argv)
 
 
@@ -713,12 +721,37 @@ def build_hybrid_index(
     return index_stats
 
 
+def build_index_from_existing_chunks(chunks_path: Path) -> Dict[str, Any]:
+    """Upsert committed ``chunks.jsonl`` into Chroma + BM25 without re-chunking."""
+    from backend.app.rag.indexing import build_indexes_from_chunks, load_chunks_jsonl
+
+    if not chunks_path.is_file():
+        raise FileNotFoundError(f"chunks.jsonl missing: {chunks_path}")
+    chunks = load_chunks_jsonl(chunks_path)
+    if not chunks:
+        raise ValueError(f"chunks.jsonl is empty: {chunks_path}")
+    index_stats = build_indexes_from_chunks(chunks, reset_chroma=True)
+    index_stats["chunks_path"] = str(chunks_path)
+    index_stats["source"] = "from_chunks"
+    return index_stats
+
+
 def main(argv: Optional[Sequence[str]] = None) -> int:
     logging.basicConfig(
         level=logging.INFO,
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
     )
     args = parse_args(argv)
+
+    if args.from_chunks:
+        try:
+            stats = build_index_from_existing_chunks(args.chunks_output)
+        except (FileNotFoundError, ValueError) as exc:
+            logger.error("%s", exc)
+            return 1
+        logger.info("Hybrid index build complete: %s", stats)
+        return 0
+
     manifest = load_sources_manifest(args.manifest)
 
     if not args.chunks_only and not args.skip_extract:

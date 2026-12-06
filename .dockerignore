@@ -1,0 +1,58 @@
+# Git / IDE
+.git
+.github
+.vscode
+.idea
+**/.DS_Store
+Thumbs.db
+
+# Secrets — never bake into the image
+.env
+**/.env
+**/.env.*
+docs/.env
+
+# Python caches / local venvs
+.venv
+venv
+env
+**/__pycache__
+**/*.py[cod]
+**/*.egg-info
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.hf_cache
+
+# Frontend (served on Vercel, not this image)
+frontend/node_modules
+frontend/dist
+frontend/.vite
+frontend/src
+frontend/public
+frontend/index.html
+frontend/package.json
+frontend/package-lock.json
+frontend/tsconfig.json
+frontend/vite.config.ts
+frontend/.env.example
+
+# Local / heavy data not needed at serve time
+data/raw
+data/chroma_db
+data/_chroma_smoke
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.db
+
+# Tests and docs (keep deployment-plan out of runtime image weight)
+tests
+docs
+*.md
+!README.md
+
+# Misc
+AgentStores
+agent-transcripts
+terminals

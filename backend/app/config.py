@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import FrozenSet, Literal, Tuple
 from urllib.parse import urlparse
 
-from pydantic import Field
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # Project root: c:\Mutual Fund FAQ assistant
@@ -109,6 +109,7 @@ class Settings(BaseSettings):
         env_file=str(PROJECT_ROOT / ".env"),
         env_file_encoding="utf-8",
         extra="ignore",
+        populate_by_name=True,
     )
 
     llm_provider: Literal["groq", "openai", "gemini"] = "groq"
@@ -134,7 +135,11 @@ class Settings(BaseSettings):
     sqlite_db_path: Path = Field(default=PROJECT_ROOT / "data" / "threads.sqlite3")
 
     api_host: str = "127.0.0.1"
-    api_port: int = 8000
+    # Railway injects PORT; local/dev may use API_PORT.
+    api_port: int = Field(
+        default=8000,
+        validation_alias=AliasChoices("API_PORT", "PORT"),
+    )
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
     log_level: str = "INFO"
 

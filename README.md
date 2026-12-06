@@ -39,7 +39,10 @@ Edit `.env` and set `GROQ_API_KEY` (see `.env.example` for paths and model defau
 Processed JSON under `data/processed/` (`normalized_schemes.json`, `chunks.jsonl`, `bm25_corpus.json`) is committed. Local `data/chroma_db/` is gitignored — rebuild it after clone:
 
 ```bash
-python scripts/build_index.py --skip-extract --build-index
+# Preferred when data/raw is absent (matches Docker/Railway):
+python scripts/build_index.py --from-chunks
+# Or re-chunk from normalized schemes + local raw snapshots:
+# python scripts/build_index.py --skip-extract --build-index
 python scripts/verify_corpus.py
 ```
 
@@ -150,6 +153,18 @@ Isolation is covered by `tests/test_multi_thread_isolation.py`.
 
 ---
 
+## Deploy (Railway + Vercel)
+
+Production topology and checklist: [`docs/deployment-plan.md`](docs/deployment-plan.md).
+
+| Piece | Platform | Notes |
+| :--- | :--- | :--- |
+| API | Railway | Root `Dockerfile` builds Chroma from committed `chunks.jsonl` via `python scripts/build_index.py --from-chunks` |
+| UI | Vercel | Set Root Directory to `frontend`; bake `VITE_API_BASE_URL` to the Railway HTTPS origin |
+| CORS | Railway var | `CORS_ORIGINS` must list the exact Vercel origin(s) |
+
+Config-as-code: `railway.toml`, `frontend/vercel.json`.
+
 ## Project layout
 
 ```text
@@ -160,5 +175,8 @@ data/processed/       Normalized schemes, chunks.jsonl
 data/chroma_db/       Local vector index
 scripts/              Ingest, chunk, index, verify, smoke
 tests/                Unit, isolation, and eval_golden_qa
-docs/                 Architecture, problem statement, plan
+docs/                 Architecture, problem statement, plan, deployment
+Dockerfile            Railway backend image
+railway.toml          Railway build/healthcheck
+frontend/vercel.json  Vercel Vite build settings
 ```
